@@ -1,0 +1,20 @@
+{
+  "servers": {
+    "universalmcp": {
+      "type": "http",
+      "url": "https://api.universalmcp.app/mcp"
+    },
+    "givebutter": {
+      "type": "http",
+      "url": "https://api.universalmcp.app/mcp/givebutter"
+    },
+    "classy-gofundme-pro": {
+      "type": "http",
+      "url": "https://api.universalmcp.app/mcp/classy-gofundme-pro"
+    },
+    "bloomerang": {
+      "type": "http",
+      "url": "https://api.universalmcp.app/mcp/bloomerang"
+    }
+  }
+}
