@@ -6,11 +6,11 @@
     "givebutter": {
       "url": "https://api.universalmcp.app/mcp/givebutter"
     },
-    "classy-gofundme-pro": {
-      "url": "https://api.universalmcp.app/mcp/classy-gofundme-pro"
-    },
     "bloomerang": {
       "url": "https://api.universalmcp.app/mcp/bloomerang"
+    },
+    "donorbox": {
+      "url": "https://api.universalmcp.app/mcp/donorbox"
     }
   }
 }

@@ -1,48 +1,84 @@
-# Nonprofit & Fundraising MCP Servers
+# Free Nonprofit, Fundraising & Civic MCP Servers for ChatGPT, Claude & AI Agents
 
 [![UniversalMCP MCP connector](https://glama.ai/mcp/connectors/app.universalmcp/hub/badges/score.svg)](https://glama.ai/mcp/connectors/app.universalmcp/hub)
 [![Official MCP Registry](https://img.shields.io/badge/Official%20MCP%20Registry-app.universalmcp%2Fhub-2563eb)](https://registry.modelcontextprotocol.io/v0.1/servers/app.universalmcp%2Fhub/versions/latest)
 [![Pricing: 100% Free](https://img.shields.io/badge/Pricing-100%25%20Free%20for%20Everyone-16a34a)](https://universalmcp.app)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
 
-Connect ChatGPT, Claude, GrokBot, Cursor, VS Code, and Claude Code directly to your nonprofit CRM, fundraising, grant management, church management, and membership platforms over stateless remote Streamable HTTP MCP. Powered by [UniversalMCP](https://universalmcp.app), every server is **100% free for everyone** with zero self-hosting and zero stored donor records.
+**Free Nonprofit, Fundraising & Civic MCP Servers for ChatGPT, Claude & AI Agents: Connect 153 Nonprofit, Fundraising & Civic Apps via Model Context Protocol.**
+
+Connect ChatGPT, Claude, Claude Code, Cursor, VS Code, Windsurf, and AI agents directly to **153 nonprofit donor CRM, fundraising, churches (ChMS), trade associations (AMS), grants, and civic GovTech platforms** over stateless remote Streamable HTTP MCP. Powered by [UniversalMCP](https://universalmcp.app), every endpoint is **100% free for everyone** with view-only defaults, per-user/per-area permissions, and zero stored business records.
 
 - **Website & Full Directory (16,893+ Apps):** [https://universalmcp.app](https://universalmcp.app)
-- **Flagship Hub Endpoint (Streamable HTTP):** `https://api.universalmcp.app/mcp`
+- **Flagship Multi-App Hub Endpoint:** `https://api.universalmcp.app/mcp`
 - **Dedicated Per-App Endpoints:** `https://api.universalmcp.app/mcp/<slug>`
-- **Authentication:** OAuth 2.0 / 2.1 Dynamic Discovery (`/.well-known/oauth-protected-resource`)
+- **Authentication:** OAuth 2.0 / 2.1 Dynamic Discovery (`/.well-known/oauth-protected-resource`) with bring-your-own credentials
 - **Pricing:** **100% free for everyone** (individuals and teams, unlimited apps, unlimited users, no credit card required)
+- **Machine-Readable Catalog:** [`catalog.json`](./catalog.json)
 - **Operator:** **Lancaster Agentic LLC** (`ops@universalmcp.app`)
+
+---
+
+## Browse All 153 Nonprofit, Fundraising & Civic MCP Servers by Stack
+
+Every single nonprofit, fundraising & civic integration is organized into fast-loading Markdown tables inside [`stacks/`](./stacks/) so GitHub renders 100% of endpoints with zero truncation:
+
+| Micro-Category Stack | Apps | Top Recognizable Software | Endpoint Table |
+|---|---:|---|---|
+| **Donor CRM, Fundraising & Grants** | 107 | Givebutter, Bloomerang, Donorbox, WildApricot, Little Green Light | [donor-crm-and-fundraising.md](./stacks/donor-crm-and-fundraising.md) |
+| **Churches (ChMS), Associations (AMS) & Civic** | 46 | Subsplash, Pushpay, ChMeetings, FellowshipOne, MembershipWorks | [churches-associations-and-civic.md](./stacks/churches-associations-and-civic.md) |
+
+---
+
+## Featured Nonprofit, Fundraising & Civic MCP Servers (Quick Preview)
+
+| Software | Auth | Free MCP Endpoint | Official API Docs | Connect Free |
+|---|---|---|---|---|
+| **Givebutter** | OAuth 2.0 | `https://api.universalmcp.app/mcp/givebutter` | [API Docs](https://givebutter.com/integrations) | [Setup Guide](https://universalmcp.app/mcp/givebutter) |
+| **Bloomerang** | Bearer Token | `https://api.universalmcp.app/mcp/bloomerang` | [Vendor Site](https://bloomerang.com/) | [Setup Guide](https://universalmcp.app/mcp/bloomerang) |
+| **Donorbox** | OAuth 2.0 | `https://api.universalmcp.app/mcp/donorbox` | [API Docs](https://github.com/donorbox/donorbox-api) | [Setup Guide](https://universalmcp.app/mcp/donorbox) |
+| **WildApricot** | OAuth 2.0 | `https://api.universalmcp.app/mcp/wildapricot` | [API Docs](https://forums.wildapricot.com/forums/309658-developers) | [Setup Guide](https://universalmcp.app/mcp/wildapricot) |
+| **Little Green Light** | OAuth 2.0 | `https://api.universalmcp.app/mcp/little-green-light` | [API Docs](https://api.littlegreenlight.com/api-docs/) | [Setup Guide](https://universalmcp.app/mcp/little-green-light) |
+| **Classy (GoFundMe Pro)** | Bearer Token | `https://api.universalmcp.app/mcp/classy-gofundme-pro` | [Vendor Site](https://pro.gofundme.com/) | [Setup Guide](https://universalmcp.app/mcp/classy-gofundme-pro) |
+| **Blackbaud CRM** | Bearer Token | `https://api.universalmcp.app/mcp/blackbaud-crm` | [Vendor Site](https://www.blackbaud.com) | [Setup Guide](https://universalmcp.app/mcp/blackbaud-crm) |
+| **NeonCRM** | OAuth 2.0 | `https://api.universalmcp.app/mcp/neoncrm` | [API Docs](https://developer.neoncrm.com/api/) | [Setup Guide](https://universalmcp.app/mcp/neoncrm) |
+| **Virtuous CRM** | OAuth 2.0 | `https://api.universalmcp.app/mcp/virtuous-crm` | [API Docs](https://api.virtuoussoftware.com/) | [Setup Guide](https://universalmcp.app/mcp/virtuous-crm) |
+| **Bonterra (EveryAction / Network for Good)** | Bearer Token | `https://api.universalmcp.app/mcp/bonterra-everyaction-network-for-good` | [Vendor Site](https://www.bonterratech.com) | [Setup Guide](https://universalmcp.app/mcp/bonterra-everyaction-network-for-good) |
+| **Raisely** | API Key | `https://api.universalmcp.app/mcp/raisely` | [API Docs](https://developers.raisely.com/v3.0/reference) | [Setup Guide](https://universalmcp.app/mcp/raisely) |
+| **Fundraise Up** | OAuth 2.0 | `https://api.universalmcp.app/mcp/fundraise-up` | [API Docs](https://fundraiseup.com/docs/zapier/) | [Setup Guide](https://universalmcp.app/mcp/fundraise-up) |
+| **DonorPerfect** | Bearer Token | `https://api.universalmcp.app/mcp/donorperfect` | [Vendor Site](https://www.donorperfect.com) | [Setup Guide](https://universalmcp.app/mcp/donorperfect) |
+| **EveryAction** | OAuth 2.0 | `https://api.universalmcp.app/mcp/everyaction` | [API Docs](https://docs.everyaction.com/reference/overview) | [Setup Guide](https://universalmcp.app/mcp/everyaction) |
+| **NationBuilder** | OAuth 2.0 | `https://api.universalmcp.app/mcp/nationbuilder` | [API Docs](https://nationbuilder.com/api_documentation) | [Setup Guide](https://universalmcp.app/mcp/nationbuilder) |
 
 ---
 
 ## Quickstart Setup by AI Client
 
-Connect the flagship hub (`https://api.universalmcp.app/mcp`) to reach all of your linked apps at once, or paste any dedicated endpoint from the table below (for example, `https://api.universalmcp.app/mcp/givebutter`).
+Connect the flagship hub (`https://api.universalmcp.app/mcp`) to reach all of your linked business apps at once, or paste any dedicated endpoint from [`stacks/`](./stacks/) (for example, `https://api.universalmcp.app/mcp/givebutter`).
 
 ### ChatGPT
 
-1. Open **ChatGPT** and go to **Plugins** (or **Settings -> Apps & Connectors -> Create**).
-2. Click **+ (Add custom MCP server)**.
-3. Enter `Givebutter` (or `UniversalMCP`) as the name, paste `https://api.universalmcp.app/mcp/givebutter`, and select **OAuth** authentication.
-4. Click **Create**, sign in with your UniversalMCP account, and click **Allow**.
+1. Open **ChatGPT** and go to **Settings -> Apps & Connectors -> Create** (Developer Mode or Custom Connector).
+2. Enter `Givebutter` (or `UniversalMCP`) as the name and paste `https://api.universalmcp.app/mcp/givebutter`.
+3. Select **OAuth** authentication, click **Create**, sign in to your UniversalMCP account, and click **Allow**.
 
 ### Claude (Web & Desktop)
 
-1. Open **Claude** (`claude.ai` or Claude Desktop) and go to **Settings -> Connectors**.
-2. Click **Add -> Custom -> Web**.
-3. Name it `Givebutter` (or `UniversalMCP`) and paste `https://api.universalmcp.app/mcp/givebutter`.
-4. Complete the UniversalMCP OAuth 2.0 sign-in prompt to enable it across Claude web, desktop, and mobile.
+1. Open **Claude** (`claude.ai` or Claude Desktop) and go to **Settings -> Connectors -> Add custom connector**.
+2. Name it `Givebutter` (or `UniversalMCP`) and paste `https://api.universalmcp.app/mcp/givebutter`.
+3. Complete the OAuth 2.0 browser sign-in prompt to enable it across Claude web, desktop, and mobile.
 
-### GrokBot
+### Claude Code
 
-1. Open **GrokBot** and go to **Connect apps -> Add a custom connector**.
-2. Enter `Givebutter` as the name, choose **Remote HTTPS**, and paste `https://api.universalmcp.app/mcp/givebutter`.
-3. Click **Add plugin** and complete the OAuth 2.1 sign-in prompt.
+Run in your terminal (see [`examples/claude-code.sh`](./examples/claude-code.sh)):
+
+```bash
+claude mcp add --transport http givebutter https://api.universalmcp.app/mcp/givebutter
+```
 
 ### Cursor
 
-Add the following to `~/.cursor/mcp.json` or `.cursor/mcp.json` (see [`examples/mcp.json`](./examples/mcp.json)):
+Add to `~/.cursor/mcp.json` or `.cursor/mcp.json` (see [`examples/mcp.json`](./examples/mcp.json)):
 
 ```json
 {
@@ -53,11 +89,11 @@ Add the following to `~/.cursor/mcp.json` or `.cursor/mcp.json` (see [`examples/
     "givebutter": {
       "url": "https://api.universalmcp.app/mcp/givebutter"
     },
-    "classy-gofundme-pro": {
-      "url": "https://api.universalmcp.app/mcp/classy-gofundme-pro"
-    },
     "bloomerang": {
       "url": "https://api.universalmcp.app/mcp/bloomerang"
+    },
+    "donorbox": {
+      "url": "https://api.universalmcp.app/mcp/donorbox"
     }
   }
 }
@@ -65,7 +101,7 @@ Add the following to `~/.cursor/mcp.json` or `.cursor/mcp.json` (see [`examples/
 
 ### VS Code (GitHub Copilot / MCP)
 
-Add the following to `.vscode/mcp.json` (see [`examples/vscode-mcp.json`](./examples/vscode-mcp.json)):
+Add to `.vscode/mcp.json` (see [`examples/vscode-mcp.json`](./examples/vscode-mcp.json)):
 
 ```json
 {
@@ -78,105 +114,81 @@ Add the following to `.vscode/mcp.json` (see [`examples/vscode-mcp.json`](./exam
       "type": "http",
       "url": "https://api.universalmcp.app/mcp/givebutter"
     },
-    "classy-gofundme-pro": {
-      "type": "http",
-      "url": "https://api.universalmcp.app/mcp/classy-gofundme-pro"
-    },
     "bloomerang": {
       "type": "http",
       "url": "https://api.universalmcp.app/mcp/bloomerang"
+    },
+    "donorbox": {
+      "type": "http",
+      "url": "https://api.universalmcp.app/mcp/donorbox"
     }
   }
 }
 ```
 
-### Claude Code
+### Windsurf
 
-Run in your terminal (see [`examples/claude-code.sh`](./examples/claude-code.sh)):
+Add to `~/.codeium/windsurf/mcp_config.json`:
 
-```bash
-claude mcp add --transport http givebutter https://api.universalmcp.app/mcp/givebutter
+```json
+{
+  "mcpServers": {
+    "universalmcp": {
+      "serverUrl": "https://api.universalmcp.app/mcp"
+    }
+  }
+}
 ```
-
-Then start `claude` and run `/mcp` to authenticate via OAuth.
-
----
-
-## Live Nonprofit & Fundraising Remote MCP Servers (36 Verified Endpoints)
-
-Every row below is a live remote Streamable HTTP MCP server with automatic OAuth discovery and a dedicated setup guide. Machine-readable manifest: [`servers.json`](./servers.json).
-
-| Software | Integration Mode | Dedicated Remote MCP Endpoint | Live Setup Guide |
-|---|---|---|---|
-| **Givebutter** | REST API | `https://api.universalmcp.app/mcp/givebutter` | [Givebutter MCP Guide](https://universalmcp.app/mcp/givebutter) |
-| **Classy (GoFundMe Pro)** | REST API | `https://api.universalmcp.app/mcp/classy-gofundme-pro` | [Classy (GoFundMe Pro) MCP Guide](https://universalmcp.app/mcp/classy-gofundme-pro) |
-| **Bloomerang** | REST / BYO Credentials | `https://api.universalmcp.app/mcp/bloomerang` | [Bloomerang MCP Guide](https://universalmcp.app/mcp/bloomerang) |
-| **Donorbox** | REST / BYO Credentials | `https://api.universalmcp.app/mcp/donorbox` | [Donorbox MCP Guide](https://universalmcp.app/mcp/donorbox) |
-| **Blackbaud CRM** | REST API | `https://api.universalmcp.app/mcp/blackbaud-crm` | [Blackbaud CRM MCP Guide](https://universalmcp.app/mcp/blackbaud-crm) |
-| **WildApricot** | REST API | `https://api.universalmcp.app/mcp/wildapricot` | [WildApricot MCP Guide](https://universalmcp.app/mcp/wildapricot) |
-| **Little Green Light** | REST / BYO Credentials | `https://api.universalmcp.app/mcp/little-green-light` | [Little Green Light MCP Guide](https://universalmcp.app/mcp/little-green-light) |
-| **NeonCRM** | REST / BYO Credentials | `https://api.universalmcp.app/mcp/neoncrm` | [NeonCRM MCP Guide](https://universalmcp.app/mcp/neoncrm) |
-| **Virtuous CRM** | REST / BYO Credentials | `https://api.universalmcp.app/mcp/virtuous-crm` | [Virtuous CRM MCP Guide](https://universalmcp.app/mcp/virtuous-crm) |
-| **Bonterra (EveryAction / Network for Good)** | REST / BYO Credentials | `https://api.universalmcp.app/mcp/bonterra-everyaction-network-for-good` | [Bonterra (EveryAction / Network for Good) MCP Guide](https://universalmcp.app/mcp/bonterra-everyaction-network-for-good) |
-| **Raisely** | OpenAPI / REST | `https://api.universalmcp.app/mcp/raisely` | [Raisely MCP Guide](https://universalmcp.app/mcp/raisely) |
-| **Fundraise Up** | REST API | `https://api.universalmcp.app/mcp/fundraise-up` | [Fundraise Up MCP Guide](https://universalmcp.app/mcp/fundraise-up) |
-| **DonorPerfect** | REST / BYO Credentials | `https://api.universalmcp.app/mcp/donorperfect` | [DonorPerfect MCP Guide](https://universalmcp.app/mcp/donorperfect) |
-| **EveryAction** | REST / BYO Credentials | `https://api.universalmcp.app/mcp/everyaction` | [EveryAction MCP Guide](https://universalmcp.app/mcp/everyaction) |
-| **NationBuilder** | REST API | `https://api.universalmcp.app/mcp/nationbuilder` | [NationBuilder MCP Guide](https://universalmcp.app/mcp/nationbuilder) |
-| **Action Network** | REST / BYO Credentials | `https://api.universalmcp.app/mcp/action-network` | [Action Network MCP Guide](https://universalmcp.app/mcp/action-network) |
-| **Subsplash** | REST API | `https://api.universalmcp.app/mcp/subsplash` | [Subsplash MCP Guide](https://universalmcp.app/mcp/subsplash) |
-| **Pushpay** | REST API | `https://api.universalmcp.app/mcp/pushpay` | [Pushpay MCP Guide](https://universalmcp.app/mcp/pushpay) |
-| **Elvanto** | REST / BYO Credentials | `https://api.universalmcp.app/mcp/elvanto` | [Elvanto MCP Guide](https://universalmcp.app/mcp/elvanto) |
-| **ChMeetings** | REST API | `https://api.universalmcp.app/mcp/chmeetings` | [ChMeetings MCP Guide](https://universalmcp.app/mcp/chmeetings) |
-| **FellowshipOne** | REST API | `https://api.universalmcp.app/mcp/fellowshipone` | [FellowshipOne MCP Guide](https://universalmcp.app/mcp/fellowshipone) |
-| **Zeffy** | REST API | `https://api.universalmcp.app/mcp/zeffy` | [Zeffy MCP Guide](https://universalmcp.app/mcp/zeffy) |
-| **Givecloud** | REST / BYO Credentials | `https://api.universalmcp.app/mcp/givecloud` | [Givecloud MCP Guide](https://universalmcp.app/mcp/givecloud) |
-| **Give Lively** | REST / BYO Credentials | `https://api.universalmcp.app/mcp/give-lively` | [Give Lively MCP Guide](https://universalmcp.app/mcp/give-lively) |
-| **Handbid** | REST / BYO Credentials | `https://api.universalmcp.app/mcp/handbid` | [Handbid MCP Guide](https://universalmcp.app/mcp/handbid) |
-| **CharityEngine** | REST API | `https://api.universalmcp.app/mcp/charityengine` | [CharityEngine MCP Guide](https://universalmcp.app/mcp/charityengine) |
-| **Double the Donation** | REST / BYO Credentials | `https://api.universalmcp.app/mcp/double-the-donation` | [Double the Donation MCP Guide](https://universalmcp.app/mcp/double-the-donation) |
-| **Benevity** | REST / BYO Credentials | `https://api.universalmcp.app/mcp/benevity` | [Benevity MCP Guide](https://universalmcp.app/mcp/benevity) |
-| **YourCause (Blackbaud CSR)** | REST API | `https://api.universalmcp.app/mcp/yourcause-blackbaud-csr` | [YourCause (Blackbaud CSR) MCP Guide](https://universalmcp.app/mcp/yourcause-blackbaud-csr) |
-| **Submittable** | REST / BYO Credentials | `https://api.universalmcp.app/mcp/submittable` | [Submittable MCP Guide](https://universalmcp.app/mcp/submittable) |
-| **Fluxx** | REST / BYO Credentials | `https://api.universalmcp.app/mcp/fluxx` | [Fluxx MCP Guide](https://universalmcp.app/mcp/fluxx) |
-| **Foundant Technologies** | REST / BYO Credentials | `https://api.universalmcp.app/mcp/foundant-technologies` | [Foundant Technologies MCP Guide](https://universalmcp.app/mcp/foundant-technologies) |
-| **Candid** | REST / BYO Credentials | `https://api.universalmcp.app/mcp/candid` | [Candid MCP Guide](https://universalmcp.app/mcp/candid) |
-| **MembershipWorks** | REST API | `https://api.universalmcp.app/mcp/membershipworks` | [MembershipWorks MCP Guide](https://universalmcp.app/mcp/membershipworks) |
-| **GrowthZone** | REST API | `https://api.universalmcp.app/mcp/growthzone` | [GrowthZone MCP Guide](https://universalmcp.app/mcp/growthzone) |
-| **Glue Up** | REST API | `https://api.universalmcp.app/mcp/glue-up` | [Glue Up MCP Guide](https://universalmcp.app/mcp/glue-up) |
-
-Need another app? Browse all **16,893+ live remote MCP servers** at [https://universalmcp.app/directory/](https://universalmcp.app/directory/).
 
 ---
 
 ## Example AI Prompts
 
-- "Summarize this month's Givebutter campaign performance, recurring donor retention, and top 10 new donors."
-- "Find lapsed donors in Bloomerang who gave over $500 last year but have not contributed in the past 12 months."
-- "List upcoming member renewals in WildApricot expiring within 30 days and draft personalized renewal reminders."
-- "Compare peer-to-peer fundraising totals across Classy and Donorbox campaigns for our Q4 gala."
+- "Pull total campaign donations, recurring donor count, and average gift size in Givebutter or Bloomerang."
+- "List lapsed major donors who gave over $500 last year but have not contributed this year."
+- "Summarize upcoming grant reporting deadlines and active membership renewals across our association."
+- "Review volunteer shift signups and small-group attendance trends from our church management system."
 
 ---
 
 ## Security, Permissions & Pricing
 
 - **Zero stored business records:** UniversalMCP operates as a stateless pass-through MCP connector. Your credentials never appear in AI chat threads, and business records are never stored at rest or used to train AI models.
-- **View-only defaults & 1-click disconnect:** New connections start in view-only mode with a timestamped activity log and instant 1-click disconnect.
-- **Per-user, per-area permissions:** Share company connections safely with teammates while controlling exactly which modules each user can view or update.
+- **View-only defaults & 1-click disconnect:** New connections start in view-only mode with a timestamped activity timeline and instant 1-click disconnect.
+- **Per-user, per-area permissions:** Share company connections safely with teammates while controlling exactly which software areas each user can view or update.
 - **100% free for everyone:** Free for individuals and teams (`$0/month`), unlimited apps, unlimited users, and no credit card required.
 
 ---
 
-## Related UniversalMCP Repositories
+## Full UniversalMCP Vertical Repository Network (16,893 Free MCP Servers)
 
-- [`LancasterAgentic/universalmcp`](https://github.com/LancasterAgentic/universalmcp) - Flagship UniversalMCP Hub (16,893+ Business Apps)
-- [`LancasterAgentic/openapi-to-mcp`](https://github.com/LancasterAgentic/openapi-to-mcp) - OpenAPI / Swagger / REST to MCP
-- [`LancasterAgentic/accounting-erp-mcp-servers`](https://github.com/LancasterAgentic/accounting-erp-mcp-servers) - Accounting & ERP MCP Servers
-- [`LancasterAgentic/ecommerce-mcp-servers`](https://github.com/LancasterAgentic/ecommerce-mcp-servers) - Ecommerce, Shipping & Inventory MCP Servers
-- [`LancasterAgentic/crm-sales-mcp-servers`](https://github.com/LancasterAgentic/crm-sales-mcp-servers) - CRM & Sales MCP Servers
-- [`LancasterAgentic/devops-security-mcp-servers`](https://github.com/LancasterAgentic/devops-security-mcp-servers) - DevOps, IT & Security MCP Servers
-- [`LancasterAgentic/hr-payroll-mcp-servers`](https://github.com/LancasterAgentic/hr-payroll-mcp-servers) - HR, Payroll & Recruiting MCP Servers
-- [`LancasterAgentic/field-service-mcp-servers`](https://github.com/LancasterAgentic/field-service-mcp-servers) - Field Service, CMMS & Fleet MCP Servers
+- **[`LancasterAgentic/universalmcp`](https://github.com/LancasterAgentic/universalmcp)** - Flagship UniversalMCP Hub & A-Z Directory (16,893 Apps)
+- **[`LancasterAgentic/openapi-to-mcp`](https://github.com/LancasterAgentic/openapi-to-mcp)** - Convert Any OpenAPI, Swagger, or REST API to Remote MCP
+
+| Vertical Repository | Apps | Focus |
+|---|---:|---|
+| [`LancasterAgentic/accounting-erp-mcp-servers`](https://github.com/LancasterAgentic/accounting-erp-mcp-servers) | 905 | Accounting & ERP |
+| [`LancasterAgentic/ai-automation-mcp-servers`](https://github.com/LancasterAgentic/ai-automation-mcp-servers) | 1,841 | AI & Automation |
+| [`LancasterAgentic/business-operations-mcp-servers`](https://github.com/LancasterAgentic/business-operations-mcp-servers) | 341 | Business Operations & Vertical SaaS |
+| [`LancasterAgentic/communications-productivity-mcp-servers`](https://github.com/LancasterAgentic/communications-productivity-mcp-servers) | 2,400 | Communications & Productivity |
+| [`LancasterAgentic/construction-real-estate-mcp-servers`](https://github.com/LancasterAgentic/construction-real-estate-mcp-servers) | 186 | Construction & Real Estate |
+| [`LancasterAgentic/crm-sales-mcp-servers`](https://github.com/LancasterAgentic/crm-sales-mcp-servers) | 1,615 | CRM & Sales |
+| [`LancasterAgentic/customer-support-mcp-servers`](https://github.com/LancasterAgentic/customer-support-mcp-servers) | 333 | Customer Support & ITSM |
+| [`LancasterAgentic/data-analytics-bi-mcp-servers`](https://github.com/LancasterAgentic/data-analytics-bi-mcp-servers) | 963 | Data, Analytics & BI |
+| [`LancasterAgentic/devops-security-mcp-servers`](https://github.com/LancasterAgentic/devops-security-mcp-servers) | 1,943 | DevOps, Cloud & Security |
+| [`LancasterAgentic/ecommerce-mcp-servers`](https://github.com/LancasterAgentic/ecommerce-mcp-servers) | 626 | E-Commerce & Retail |
+| [`LancasterAgentic/education-lms-mcp-servers`](https://github.com/LancasterAgentic/education-lms-mcp-servers) | 266 | Education & LMS |
+| [`LancasterAgentic/field-service-mcp-servers`](https://github.com/LancasterAgentic/field-service-mcp-servers) | 395 | Field Service, Trades & Automotive |
+| [`LancasterAgentic/finance-fintech-mcp-servers`](https://github.com/LancasterAgentic/finance-fintech-mcp-servers) | 356 | Finance, FinTech & Insurance |
+| [`LancasterAgentic/healthcare-medical-mcp-servers`](https://github.com/LancasterAgentic/healthcare-medical-mcp-servers) | 390 | Healthcare & Medical |
+| [`LancasterAgentic/hospitality-events-mcp-servers`](https://github.com/LancasterAgentic/hospitality-events-mcp-servers) | 405 | Hospitality, Events & Leisure |
+| [`LancasterAgentic/hr-payroll-mcp-servers`](https://github.com/LancasterAgentic/hr-payroll-mcp-servers) | 644 | HR, Payroll & Recruiting |
+| [`LancasterAgentic/legal-compliance-mcp-servers`](https://github.com/LancasterAgentic/legal-compliance-mcp-servers) | 281 | Legal & Compliance |
+| [`LancasterAgentic/logistics-supply-chain-mcp-servers`](https://github.com/LancasterAgentic/logistics-supply-chain-mcp-servers) | 196 | Logistics, Freight & Fleet |
+| [`LancasterAgentic/manufacturing-inventory-mcp-servers`](https://github.com/LancasterAgentic/manufacturing-inventory-mcp-servers) | 561 | Manufacturing, Inventory & Wholesale |
+| [`LancasterAgentic/marketing-analytics-mcp-servers`](https://github.com/LancasterAgentic/marketing-analytics-mcp-servers) | 1,533 | Marketing & Growth |
+| [`LancasterAgentic/nonprofit-mcp-servers`](https://github.com/LancasterAgentic/nonprofit-mcp-servers) *(this repo)* | 153 | Nonprofit, Fundraising & Civic |
+| [`LancasterAgentic/project-management-mcp-servers`](https://github.com/LancasterAgentic/project-management-mcp-servers) | 560 | Project Management & Workspaces |
 
 ---
 
