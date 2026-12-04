@@ -18,6 +18,26 @@ Powered by **[Universal MCP](https://universalmcp.app)** (full catalog: **167,87
 
 ---
 
+<!-- START:BUSINESS_SUBCATEGORIES -->
+## Browse Nonprofit & Fundraising by Business Sub-Category (10 Niche Guides)
+
+Jump straight to curated sub-industry MCP guides with real-world buyer prompts, read-only safety guidance, copy-paste configs, and matching software tables — also mirrored as static HTML docs at [lancasteragentic.github.io/nonprofit/](https://lancasteragentic.github.io/nonprofit/) and live at [https://universalmcp.app/category/education-and-nonprofit-civic](https://universalmcp.app/category/education-and-nonprofit-civic):
+
+| Business Sub-Category Guide | Matching Tools | HTML Docs Mirror |
+|---|---:|---|
+| **[Church Management (ChMS) & Ministry Giving](https://github.com/LancasterAgentic/nonprofit-mcp-servers/blob/main/industries/church-management-mcp-servers.md)** | 171 | [Docs Page](https://lancasteragentic.github.io/nonprofit/church-management/) |
+| **[Donor CRM, Online Giving & Major Gifts](https://github.com/LancasterAgentic/nonprofit-mcp-servers/blob/main/industries/donor-crm-fundraising-mcp-servers.md)** | 126 | [Docs Page](https://lancasteragentic.github.io/nonprofit/donor-crm-fundraising/) |
+| **[Grant Management & Foundation Compliance](https://github.com/LancasterAgentic/nonprofit-mcp-servers/blob/main/industries/grant-management-mcp-servers.md)** | 215 | [Docs Page](https://lancasteragentic.github.io/nonprofit/grant-management/) |
+| **[Volunteer Management & Event Shifts](https://github.com/LancasterAgentic/nonprofit-mcp-servers/blob/main/industries/volunteer-coordination-mcp-servers.md)** | 316 | [Docs Page](https://lancasteragentic.github.io/nonprofit/volunteer-coordination/) |
+| **[Associations, Chambers & Membership Organizations](https://github.com/LancasterAgentic/nonprofit-mcp-servers/blob/main/industries/membership-associations-mcp-servers.md)** | 286 | [Docs Page](https://lancasteragentic.github.io/nonprofit/membership-associations/) |
+| **[Peer-to-Peer, Auctions & Charity Galas](https://github.com/LancasterAgentic/nonprofit-mcp-servers/blob/main/industries/peer-to-peer-crowdfunding-mcp-servers.md)** | 80 | [Docs Page](https://lancasteragentic.github.io/nonprofit/peer-to-peer-crowdfunding/) |
+| **[Advocacy, Civic Tech & Political Campaigns](https://github.com/LancasterAgentic/nonprofit-mcp-servers/blob/main/industries/advocacy-civic-engagement-mcp-servers.md)** | 137 | [Docs Page](https://lancasteragentic.github.io/nonprofit/advocacy-civic-engagement/) |
+| **[Arts, Museums, Theaters & Cultural Nonprofits](https://github.com/LancasterAgentic/nonprofit-mcp-servers/blob/main/industries/arts-culture-museums-mcp-servers.md)** | 282 | [Docs Page](https://lancasteragentic.github.io/nonprofit/arts-culture-museums/) |
+| **[Alumni Relations & Higher-Ed Advancement](https://github.com/LancasterAgentic/nonprofit-mcp-servers/blob/main/industries/alumni-foundation-relations-mcp-servers.md)** | 138 | [Docs Page](https://lancasteragentic.github.io/nonprofit/alumni-foundation-relations/) |
+| **[Program Casework, Outcomes & Impact Measurement](https://github.com/LancasterAgentic/nonprofit-mcp-servers/blob/main/industries/nonprofit-impact-reporting-mcp-servers.md)** | 555 | [Docs Page](https://lancasteragentic.github.io/nonprofit/nonprofit-impact-reporting/) |
+
+<!-- END:BUSINESS_SUBCATEGORIES -->
+
 ## Featured Nonprofit & Civic Software Integrations
 
 | Software | Category | Description | Connect |
