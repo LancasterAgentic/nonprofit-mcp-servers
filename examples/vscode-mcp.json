@@ -1,0 +1,20 @@
+{
+  "servers": {
+    "universalmcp": {
+      "type": "http",
+      "url": "https://api.universalmcp.app/mcp"
+    },
+    "givebutter": {
+      "type": "http",
+      "url": "https://api.universalmcp.app/mcp/givebutter"
+    },
+    "bloomerang": {
+      "type": "http",
+      "url": "https://api.universalmcp.app/mcp/bloomerang"
+    },
+    "donorbox": {
+      "type": "http",
+      "url": "https://api.universalmcp.app/mcp/donorbox"
+    }
+  }
+}
